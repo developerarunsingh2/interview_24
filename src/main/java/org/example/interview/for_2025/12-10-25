@@ -1,0 +1,15 @@
+// EmplyeeList:
+return map: key designation, value is list of emp:
+fn, ln, des, sal
+Map<String, Employee> emplyeeMap = employeeList.stream().filter(n->n.getDesignation().equals("")||n.getDesig.collect(Collectors.groupingBy(Employee::getDesignation,
+Emp
+// normal java
+String name = "Test";
+What is Atomic Integer?
+What is Rest Services?
+
+Get missing number in unsorted consecutive list of integer. Ex: input = [4,1,5,7,3,6,9], output should be [2,8]
+
+int l = input.length;
+
+
